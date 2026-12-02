@@ -14,14 +14,14 @@ x install oxigraph
 
 ## Code insight
 
-Total: **85,404** lines of code across **206** files in the top 5 languages.
+Total: **85,853** lines of code across **209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 78,815 | 1,272 | 5,561 | 160 |
+| Rust | 79,234 | 1,275 | 5,592 | 162 |
 | Json | 2,377 | 0 | 0 | 4 |
 | Python | 1,958 | 25 | 251 | 11 |
-| Toml | 1,118 | 3 | 124 | 26 |
+| Toml | 1,146 | 3 | 128 | 27 |
 | TypeScript | 479 | 3 | 62 | 5 |
 
 ## Source
@@ -37,22 +37,22 @@ Total: **85,404** lines of code across **206** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,079 · **Forks**: 200 · **Open issues**: 422 · **Contributors**: 48
+- **Stars**: 2,080 · **Forks**: 203 · **Open issues**: 422 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1218 · **Open PRs**: 29 · **Closed issues**: 279 · **Open issues**: 143 · **Commits**: 2465
+- **Releases**: 79 · **Merged PRs**: 1221 · **Open PRs**: 31 · **Closed issues**: 279 · **Open issues**: 143 · **Commits**: 2468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 27 | 8 | 3 | 7 | 26 |
-| last60d | 2026-10-02 | 2 | 52 | 12 | 8 | 17 | 51 |
-| 90d | 2026-09-02 | 3 | 84 | 15 | 12 | 19 | 85 |
-| last180d | 2026-06-04 | 5 | 183 | 18 | 39 | 33 | 181 |
-| 360d | 2025-12-06 | 12 | 310 | 22 | 54 | 50 | 324 |
-| last720d | 2024-12-11 | 27 | 533 | 27 | 92 | 77 | 595 |
+| 30d | 2026-11-02 | 0 | 30 | 10 | 3 | 7 | 29 |
+| last60d | 2026-10-03 | 2 | 55 | 14 | 8 | 17 | 54 |
+| 90d | 2026-09-03 | 2 | 87 | 17 | 12 | 19 | 88 |
+| last180d | 2026-06-05 | 5 | 186 | 20 | 39 | 33 | 184 |
+| 360d | 2025-12-07 | 12 | 313 | 24 | 54 | 50 | 327 |
+| last720d | 2024-12-12 | 27 | 536 | 29 | 92 | 77 | 598 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:36:05Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:14:29Z._
