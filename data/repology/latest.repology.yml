@@ -77,48 +77,6 @@
     - librust-oxigraph-dev
     - librust-oxrocksdb-sys-dev
   visiblename: oxigraph
-  version: 0.5.9
-  origversion: 0.5.9+ds-3
-  status: legacy
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: oxigraph
-  binnames:
-    - oxigraph
-    - libjs-oxigraph
-    - node-oxigraph
-    - librust-oxrdf-dev
-    - librust-oxsdatatypes-dev
-    - librust-sparesults-dev
-    - librust-spargebra-dev
-    - librust-oxigraph-dev
-    - librust-oxrocksdb-sys-dev
-  visiblename: oxigraph
-  version: 0.5.11
-  origversion: 0.5.11+ds-1
-  status: legacy
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: oxigraph
-  binnames:
-    - oxigraph
-    - libjs-oxigraph
-    - node-oxigraph
-    - librust-oxrdf-dev
-    - librust-oxsdatatypes-dev
-    - librust-sparesults-dev
-    - librust-spargebra-dev
-    - librust-oxigraph-dev
-    - librust-oxrocksdb-sys-dev
-  visiblename: oxigraph
   version: 0.5.12
   origversion: 0.5.12+ds-1
   status: outdated
@@ -206,6 +164,20 @@
   maintainers:
     - astro@spaceboyz.net
     - phil@grmr.de
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_26_11
+  srcname: oxigraph
+  visiblename: oxigraph
+  version: 0.5.11
+  origversion: null
+  status: outdated
+  summary: SPARQL graph database
+  maintainers:
+    - astro@spaceboyz.net
+    - phil@grmr.de
+    - thibaut.smith@mailbox.org
   licenses:
     - Apache-2.0
     - MIT
