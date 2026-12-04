@@ -32,27 +32,27 @@ Total: **85,853** lines of code across **209** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.13` (2026-10-22)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,080 · **Forks**: 203 · **Open issues**: 422 · **Contributors**: 48
+- **Stars**: 2,084 · **Forks**: 204 · **Open issues**: 422 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1221 · **Open PRs**: 31 · **Closed issues**: 279 · **Open issues**: 143 · **Commits**: 2468
+- **Releases**: 79 · **Merged PRs**: 1222 · **Open PRs**: 32 · **Closed issues**: 279 · **Open issues**: 143 · **Commits**: 2469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 30 | 10 | 3 | 7 | 29 |
-| last60d | 2026-10-03 | 2 | 55 | 14 | 8 | 17 | 54 |
-| 90d | 2026-09-03 | 2 | 87 | 17 | 12 | 19 | 88 |
-| last180d | 2026-06-05 | 5 | 186 | 20 | 39 | 33 | 184 |
-| 360d | 2025-12-07 | 12 | 313 | 24 | 54 | 50 | 327 |
-| last720d | 2024-12-12 | 27 | 536 | 29 | 92 | 77 | 598 |
+| 30d | 2026-11-04 | 0 | 28 | 11 | 2 | 6 | 30 |
+| last60d | 2026-10-05 | 2 | 56 | 15 | 8 | 17 | 55 |
+| 90d | 2026-09-05 | 2 | 88 | 18 | 12 | 19 | 89 |
+| last180d | 2026-06-07 | 5 | 185 | 21 | 39 | 33 | 185 |
+| 360d | 2025-12-09 | 12 | 314 | 25 | 54 | 49 | 328 |
+| last720d | 2024-12-14 | 27 | 537 | 30 | 92 | 77 | 599 |
 
 ## Release assets
 
@@ -67,6 +67,18 @@ Total: **85,853** lines of code across **209** files in the top 5 languages.
 | [oxigraph_v0.5.13_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_x86_64_linux_gnu) | 21.2 MiB | `native/linux/x64/glibc` |
 | [oxigraph_v0.5.13_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_x86_64_windows_msvc.exe) | 13.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/oxigraph). **1** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.5.8` | 🪦 legacy |
+| Debian 13 | `0.4.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.5.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.3.22` | ⚠️ outdated |
+| Nix unstable | `0.5.11` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oxigraph` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +88,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:14:29Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:11:13Z._
