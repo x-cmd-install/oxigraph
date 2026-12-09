@@ -24,6 +24,16 @@ Total: **86,183** lines of code across **209** files in the top 5 languages.
 | Toml | 1,150 | 4 | 129 | 27 |
 | TypeScript | 479 | 3 | 62 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (4/10) — Found 10/24 approved changesets -- score normalized to 4
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/oxigraph/oxigraph>
@@ -37,22 +47,22 @@ Total: **86,183** lines of code across **209** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,091 · **Forks**: 206 · **Open issues**: 429 · **Contributors**: 49
+- **Stars**: 2,094 · **Forks**: 207 · **Open issues**: 429 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1234 · **Open PRs**: 31 · **Closed issues**: 281 · **Open issues**: 148 · **Commits**: 2484
+- **Releases**: 79 · **Merged PRs**: 1234 · **Open PRs**: 33 · **Closed issues**: 282 · **Open issues**: 147 · **Commits**: 2484
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 37 | 11 | 4 | 11 | 42 |
-| last60d | 2026-10-09 | 2 | 65 | 15 | 10 | 21 | 66 |
-| 90d | 2026-09-09 | 2 | 98 | 18 | 14 | 22 | 87 |
-| last180d | 2026-06-11 | 5 | 188 | 20 | 40 | 38 | 193 |
-| 360d | 2025-12-13 | 12 | 325 | 24 | 55 | 54 | 336 |
-| last720d | 2024-12-18 | 27 | 545 | 29 | 92 | 81 | 614 |
+| 30d | 2026-11-09 | 0 | 37 | 12 | 5 | 9 | 42 |
+| last60d | 2026-10-10 | 2 | 63 | 16 | 11 | 19 | 66 |
+| 90d | 2026-09-10 | 2 | 97 | 20 | 15 | 21 | 87 |
+| last180d | 2026-06-12 | 5 | 188 | 22 | 41 | 37 | 193 |
+| 360d | 2025-12-14 | 12 | 325 | 26 | 56 | 53 | 336 |
+| last720d | 2024-12-19 | 27 | 545 | 31 | 93 | 80 | 612 |
 
 ## Release assets
 
@@ -76,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:04:53Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:22:56Z._
