@@ -14,11 +14,11 @@ x install oxigraph
 
 ## 代码洞察
 
-合计: **86,183** 行代码（覆盖前 5 种语言、共 **209** 个文件）。
+合计: **86,249** 行代码（覆盖前 5 种语言、共 **209** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 79,615 | 1,289 | 5,618 | 162 |
+| Rust | 79,681 | 1,293 | 5,621 | 162 |
 | Json | 2,303 | 0 | 0 | 4 |
 | Python | 1,977 | 25 | 256 | 11 |
 | Toml | 1,150 | 4 | 129 | 27 |
@@ -41,41 +41,41 @@ x install oxigraph
 
 ## 发布
 
-- **最新版本**: `v0.5.13` (2026-10-22)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v0.5.14` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 2,094 · **Fork**: 207 · **开放 issue**: 429 · **贡献者**: 49
+- **Star**: 2,096 · **Fork**: 207 · **开放 issue**: 429 · **贡献者**: 49
 
 ## 累计统计
 
-- **发布数**: 79 · **已合并 PR**: 1234 · **开放 PR**: 33 · **已关闭 issue**: 282 · **开放 issue**: 147 · **提交数**: 2484
+- **发布数**: 80 · **已合并 PR**: 1239 · **开放 PR**: 31 · **已关闭 issue**: 284 · **开放 issue**: 145 · **提交数**: 2489
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 37 | 12 | 5 | 9 | 42 |
-| last60d | 2026-10-10 | 2 | 63 | 16 | 11 | 19 | 66 |
-| 90d | 2026-09-10 | 2 | 97 | 20 | 15 | 21 | 87 |
-| last180d | 2026-06-12 | 5 | 188 | 22 | 41 | 37 | 193 |
-| 360d | 2025-12-14 | 12 | 325 | 26 | 56 | 53 | 336 |
-| last720d | 2024-12-19 | 27 | 545 | 31 | 93 | 80 | 612 |
+| 30d | 2026-11-10 | 1 | 42 | 10 | 6 | 8 | 47 |
+| last60d | 2026-10-11 | 3 | 68 | 14 | 13 | 17 | 71 |
+| 90d | 2026-09-11 | 3 | 101 | 18 | 17 | 19 | 92 |
+| last180d | 2026-06-13 | 6 | 193 | 20 | 43 | 35 | 198 |
+| 360d | 2025-12-15 | 13 | 325 | 24 | 58 | 51 | 341 |
+| last720d | 2024-12-20 | 28 | 550 | 29 | 94 | 78 | 615 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [oxigraph_v0.5.13.tar.gz](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13.tar.gz) | 226.9 MiB | `native/unknown` |
-| [oxigraph_v0.5.13.zip](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13.zip) | 117.9 MiB | `other` |
-| [oxigraph_v0.5.13_aarch64_apple](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_aarch64_apple) | 15.8 MiB | `other` |
-| [oxigraph_v0.5.13_aarch64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_aarch64_linux_gnu) | 19.0 MiB | `native/linux/arm64/glibc` |
-| [oxigraph_v0.5.13_aarch64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_aarch64_windows_msvc.exe) | 12.4 MiB | `native/win/arm64` |
-| [oxigraph_v0.5.13_x86_64_apple](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_x86_64_apple) | 17.7 MiB | `other` |
-| [oxigraph_v0.5.13_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_x86_64_linux_gnu) | 21.2 MiB | `native/linux/x64/glibc` |
-| [oxigraph_v0.5.13_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.13/oxigraph_v0.5.13_x86_64_windows_msvc.exe) | 13.1 MiB | `native/win/x64` |
+| [oxigraph_v0.5.14.tar.gz](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14.tar.gz) | 226.8 MiB | `native/unknown` |
+| [oxigraph_v0.5.14.zip](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14.zip) | 117.9 MiB | `other` |
+| [oxigraph_v0.5.14_aarch64_apple](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_apple) | 16.0 MiB | `other` |
+| [oxigraph_v0.5.14_aarch64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_linux_gnu) | 19.2 MiB | `native/linux/arm64/glibc` |
+| [oxigraph_v0.5.14_aarch64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_windows_msvc.exe) | 12.4 MiB | `native/win/arm64` |
+| [oxigraph_v0.5.14_x86_64_apple](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_apple) | 17.9 MiB | `other` |
+| [oxigraph_v0.5.14_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu) | 21.3 MiB | `native/linux/x64/glibc` |
+| [oxigraph_v0.5.14_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe) | 13.3 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:22:57Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:24:39Z._
