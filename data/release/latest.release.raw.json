@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 237842728,
       "digest": "sha256:0d6d90383214a14e4ef536d832d560941ce60209d68edc9288822d1ce77ebe5c",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-09T20:27:46Z",
       "updated_at": "2026-12-09T20:27:57Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16736048,
       "digest": "sha256:d4cca380ea1ad39dbd57ab9de5b6a394efc17440b522f7c4030ec12ec907bde6",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-09T21:52:35Z",
       "updated_at": "2026-12-09T21:52:36Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_apple"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 20147712,
       "digest": "sha256:6c5c5b2472a74b658d91360624503f7f0b4cee477c37f74af0d173d1f0745c55",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-09T20:30:40Z",
       "updated_at": "2026-12-09T20:30:42Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_linux_gnu"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22364696,
       "digest": "sha256:0798be325c7dde0faa58392435653736b67bf4c7b897d39267feb20e4d740ae2",
-      "download_count": 8,
+      "download_count": 32,
       "created_at": "2026-12-09T20:54:11Z",
       "updated_at": "2026-12-09T20:54:12Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 13924352,
       "digest": "sha256:c77e500efeda2382aae657f5893f6ab095afe5d6087a299ee31512ca0094d488",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:36:58Z",
       "updated_at": "2026-12-09T20:36:59Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe"
