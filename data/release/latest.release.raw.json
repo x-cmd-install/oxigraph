@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16736048,
       "digest": "sha256:d4cca380ea1ad39dbd57ab9de5b6a394efc17440b522f7c4030ec12ec907bde6",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-09T21:52:35Z",
       "updated_at": "2026-12-09T21:52:36Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_aarch64_apple"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 22364696,
       "digest": "sha256:0798be325c7dde0faa58392435653736b67bf4c7b897d39267feb20e4d740ae2",
-      "download_count": 32,
+      "download_count": 55,
       "created_at": "2026-12-09T20:54:11Z",
       "updated_at": "2026-12-09T20:54:12Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 13924352,
       "digest": "sha256:c77e500efeda2382aae657f5893f6ab095afe5d6087a299ee31512ca0094d488",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-09T20:36:58Z",
       "updated_at": "2026-12-09T20:36:59Z",
       "browser_download_url": "https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe"
