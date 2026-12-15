@@ -1,10 +1,35 @@
+- repo: nix_stable_25_05
+  srcname: oxigraph
+  visiblename: oxigraph
+  version: 0.4.9
+  origversion: null
+  status: outdated
+  summary: SPARQL graph database
+  maintainers:
+    - astro@spaceboyz.net
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_11
+  srcname: oxigraph
+  visiblename: oxigraph
+  version: 0.5.2
+  origversion: null
+  status: outdated
+  summary: SPARQL graph database
+  maintainers:
+    - astro@spaceboyz.net
+    - phil@grmr.de
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: aur
   srcname: oxigraph
   binname: oxigraph
   visiblename: oxigraph
   version: 0.5.13
   origversion: 0.5.13-1
-  status: newest
+  status: outdated
   summary: SPARQL graph database and RDF toolkit
   maintainers:
     - tpt@aur
@@ -56,8 +81,8 @@
     - librust-oxigraph-dev
     - librust-oxrocksdb-sys-dev
   visiblename: oxigraph
-  version: 0.5.8
-  origversion: 0.5.8+ds-3
+  version: 0.5.12
+  origversion: 0.5.12+ds-1
   status: legacy
   maintainers:
     - dr@jones.dk
@@ -77,9 +102,30 @@
     - librust-oxigraph-dev
     - librust-oxrocksdb-sys-dev
   visiblename: oxigraph
-  version: 0.5.12
-  origversion: 0.5.12+ds-1
-  status: outdated
+  version: 0.5.13
+  origversion: 0.5.13+ds-1
+  status: legacy
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: oxigraph
+  binnames:
+    - oxigraph
+    - libjs-oxigraph
+    - node-oxigraph
+    - librust-oxrdf-dev
+    - librust-oxsdatatypes-dev
+    - librust-sparesults-dev
+    - librust-spargebra-dev
+    - librust-oxigraph-dev
+    - librust-oxrocksdb-sys-dev
+  visiblename: oxigraph
+  version: 0.5.14
+  origversion: 0.5.14+ds-1
+  status: newest
   maintainers:
     - dr@jones.dk
   categories:
@@ -98,9 +144,9 @@
     - librust-oxigraph-dev
     - librust-oxrocksdb-sys-dev
   visiblename: oxigraph
-  version: 0.5.12
-  origversion: 0.5.12+ds-1
-  status: outdated
+  version: 0.5.14
+  origversion: 0.5.14+ds-1
+  status: newest
   maintainers:
     - dr@jones.dk
   categories:
@@ -126,31 +172,6 @@
   summary: SPARQL graph database
   maintainers:
     - astro@spaceboyz.net
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_05
-  srcname: oxigraph
-  visiblename: oxigraph
-  version: 0.4.9
-  origversion: null
-  status: outdated
-  summary: SPARQL graph database
-  maintainers:
-    - astro@spaceboyz.net
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_11
-  srcname: oxigraph
-  visiblename: oxigraph
-  version: 0.5.2
-  origversion: null
-  status: outdated
-  summary: SPARQL graph database
-  maintainers:
-    - astro@spaceboyz.net
-    - phil@grmr.de
   licenses:
     - Apache-2.0
     - MIT
@@ -196,7 +217,7 @@
     - Apache-2.0
     - MIT
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: oxigraph
   binnames:
     - oxigraph
@@ -215,7 +236,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: oxigraph
   binnames:
     - oxigraph
@@ -406,6 +427,27 @@
   version: 0.5.12
   origversion: 0.5.12+ds-1
   status: outdated
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: oxigraph
+  binnames:
+    - oxigraph
+    - libjs-oxigraph
+    - node-oxigraph
+    - librust-oxrdf-dev
+    - librust-oxsdatatypes-dev
+    - librust-sparesults-dev
+    - librust-spargebra-dev
+    - librust-oxigraph-dev
+    - librust-oxrocksdb-sys-dev
+  visiblename: oxigraph
+  version: 0.5.14
+  origversion: 0.5.14+ds-1
+  status: newest
   maintainers:
     - dr@jones.dk
   categories:
