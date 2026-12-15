@@ -14,14 +14,14 @@ x install oxigraph
 
 ## 代码洞察
 
-合计: **87,402** 行代码（覆盖前 5 种语言、共 **209** 个文件）。
+合计: **87,354** 行代码（覆盖前 5 种语言、共 **208** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 80,834 | 1,320 | 5,687 | 162 |
+| Rust | 80,791 | 1,330 | 5,675 | 161 |
 | Json | 2,303 | 0 | 0 | 4 |
-| Python | 1,977 | 25 | 256 | 11 |
-| Toml | 1,150 | 4 | 129 | 27 |
+| Python | 1,978 | 25 | 256 | 11 |
+| Toml | 1,144 | 4 | 126 | 27 |
 | TypeScript | 479 | 3 | 62 | 5 |
 
 ## OpenSSF Scorecard 评分
@@ -42,27 +42,27 @@ x install oxigraph
 ## 发布
 
 - **最新版本**: `v0.5.14` (2026-12-09)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 2,107 · **Fork**: 213 · **开放 issue**: 431 · **贡献者**: 50
+- **Star**: 2,112 · **Fork**: 214 · **开放 issue**: 431 · **贡献者**: 50
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 1250 · **开放 PR**: 33 · **已关闭 issue**: 287 · **开放 issue**: 144 · **提交数**: 2503
+- **发布数**: 80 · **已合并 PR**: 1255 · **开放 PR**: 32 · **已关闭 issue**: 287 · **开放 issue**: 144 · **提交数**: 2511
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 52 | 11 | 7 | 8 | 61 |
-| last60d | 2026-10-15 | 3 | 76 | 16 | 14 | 17 | 76 |
-| 90d | 2026-09-15 | 3 | 92 | 20 | 18 | 20 | 98 |
-| last180d | 2026-06-17 | 6 | 201 | 21 | 45 | 35 | 210 |
-| 360d | 2025-12-19 | 13 | 332 | 26 | 59 | 49 | 349 |
-| last720d | 2024-12-24 | 27 | 559 | 31 | 97 | 77 | 624 |
+| 30d | 2026-11-15 | 1 | 57 | 9 | 7 | 7 | 69 |
+| last60d | 2026-10-16 | 3 | 81 | 14 | 14 | 16 | 84 |
+| 90d | 2026-09-16 | 3 | 97 | 19 | 18 | 20 | 106 |
+| last180d | 2026-06-18 | 6 | 206 | 20 | 45 | 35 | 218 |
+| 360d | 2025-12-20 | 11 | 335 | 25 | 59 | 48 | 357 |
+| last720d | 2024-12-25 | 27 | 564 | 30 | 97 | 77 | 632 |
 
 ## Release 资产
 
@@ -77,6 +77,18 @@ x install oxigraph
 | [oxigraph_v0.5.14_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu) | 21.3 MiB | `native/linux/x64/glibc` |
 | [oxigraph_v0.5.14_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe) | 13.3 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/oxigraph) 上共有 **26** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**21** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.5.12` | 🪦 legacy |
+| Debian 13 | `0.4.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.5.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.3.22` | ⚠️ outdated |
+| Nix unstable | `0.5.11` | ⚠️ outdated |
+
 ## 改进这些数据
 
 oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `oxigraph` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +98,4 @@ oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:57:47Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:49:03Z._
