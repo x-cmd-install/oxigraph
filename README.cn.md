@@ -47,7 +47,7 @@ x install oxigraph
 
 ## 流行度
 
-- **Star**: 2,112 · **Fork**: 214 · **开放 issue**: 431 · **贡献者**: 50
+- **Star**: 2,115 · **Fork**: 214 · **开放 issue**: 431 · **贡献者**: 50
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install oxigraph
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 57 | 9 | 7 | 7 | 69 |
-| last60d | 2026-10-16 | 3 | 81 | 14 | 14 | 16 | 84 |
-| 90d | 2026-09-16 | 3 | 97 | 19 | 18 | 20 | 106 |
-| last180d | 2026-06-18 | 6 | 206 | 20 | 45 | 35 | 218 |
-| 360d | 2025-12-20 | 11 | 335 | 25 | 59 | 48 | 357 |
-| last720d | 2024-12-25 | 27 | 564 | 30 | 97 | 77 | 632 |
+| 30d | 2026-11-16 | 1 | 57 | 9 | 7 | 7 | 69 |
+| last60d | 2026-10-17 | 3 | 80 | 14 | 13 | 16 | 84 |
+| 90d | 2026-09-17 | 3 | 97 | 17 | 16 | 20 | 106 |
+| last180d | 2026-06-19 | 5 | 206 | 20 | 45 | 35 | 218 |
+| 360d | 2025-12-21 | 11 | 335 | 25 | 59 | 48 | 357 |
+| last720d | 2024-12-26 | 27 | 564 | 30 | 97 | 77 | 632 |
 
 ## Release 资产
 
@@ -77,18 +77,6 @@ x install oxigraph
 | [oxigraph_v0.5.14_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu) | 21.3 MiB | `native/linux/x64/glibc` |
 | [oxigraph_v0.5.14_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe) | 13.3 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/oxigraph) 上共有 **26** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**21** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.5.12` | 🪦 legacy |
-| Debian 13 | `0.4.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.5.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.3.22` | ⚠️ outdated |
-| Nix unstable | `0.5.11` | ⚠️ outdated |
-
 ## 改进这些数据
 
 oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `oxigraph` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +86,4 @@ oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:49:03Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T14:19:15Z._
