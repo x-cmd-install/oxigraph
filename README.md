@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,115 · **Forks**: 214 · **Open issues**: 431 · **Contributors**: 50
+- **Stars**: 2,115 · **Forks**: 215 · **Open issues**: 431 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1255 · **Open PRs**: 32 · **Closed issues**: 287 · **Open issues**: 144 · **Commits**: 2511
+- **Releases**: 80 · **Merged PRs**: 1255 · **Open PRs**: 33 · **Closed issues**: 287 · **Open issues**: 144 · **Commits**: 2511
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 57 | 9 | 7 | 7 | 69 |
-| last60d | 2026-10-17 | 3 | 80 | 14 | 13 | 16 | 84 |
-| 90d | 2026-09-17 | 3 | 97 | 17 | 16 | 20 | 106 |
-| last180d | 2026-06-19 | 5 | 206 | 20 | 45 | 35 | 218 |
-| 360d | 2025-12-21 | 11 | 335 | 25 | 59 | 48 | 357 |
-| last720d | 2024-12-26 | 27 | 564 | 30 | 97 | 77 | 632 |
+| 30d | 2026-11-17 | 1 | 56 | 9 | 7 | 6 | 69 |
+| last60d | 2026-10-18 | 3 | 78 | 15 | 13 | 16 | 84 |
+| 90d | 2026-09-18 | 3 | 96 | 18 | 16 | 20 | 106 |
+| last180d | 2026-06-20 | 5 | 205 | 21 | 45 | 35 | 218 |
+| 360d | 2025-12-22 | 11 | 335 | 26 | 59 | 48 | 357 |
+| last720d | 2024-12-27 | 27 | 564 | 31 | 97 | 77 | 632 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:19:14Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:12:18Z._
