@@ -1,28 +1,3 @@
-- repo: nix_stable_25_05
-  srcname: oxigraph
-  visiblename: oxigraph
-  version: 0.4.9
-  origversion: null
-  status: outdated
-  summary: SPARQL graph database
-  maintainers:
-    - astro@spaceboyz.net
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_11
-  srcname: oxigraph
-  visiblename: oxigraph
-  version: 0.5.2
-  origversion: null
-  status: outdated
-  summary: SPARQL graph database
-  maintainers:
-    - astro@spaceboyz.net
-    - phil@grmr.de
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: aur
   srcname: oxigraph
   binname: oxigraph
@@ -102,27 +77,6 @@
     - librust-oxigraph-dev
     - librust-oxrocksdb-sys-dev
   visiblename: oxigraph
-  version: 0.5.13
-  origversion: 0.5.13+ds-1
-  status: legacy
-  maintainers:
-    - dr@jones.dk
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: oxigraph
-  binnames:
-    - oxigraph
-    - libjs-oxigraph
-    - node-oxigraph
-    - librust-oxrdf-dev
-    - librust-oxsdatatypes-dev
-    - librust-sparesults-dev
-    - librust-spargebra-dev
-    - librust-oxigraph-dev
-    - librust-oxrocksdb-sys-dev
-  visiblename: oxigraph
   version: 0.5.14
   origversion: 0.5.14+ds-1
   status: newest
@@ -175,6 +129,31 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_25_05
+  srcname: oxigraph
+  visiblename: oxigraph
+  version: 0.4.9
+  origversion: null
+  status: outdated
+  summary: SPARQL graph database
+  maintainers:
+    - astro@spaceboyz.net
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_11
+  srcname: oxigraph
+  visiblename: oxigraph
+  version: 0.5.2
+  origversion: null
+  status: outdated
+  summary: SPARQL graph database
+  maintainers:
+    - astro@spaceboyz.net
+    - phil@grmr.de
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_stable_26_05
   srcname: oxigraph
   visiblename: oxigraph
@@ -205,9 +184,9 @@
 - repo: nix_unstable
   srcname: oxigraph
   visiblename: oxigraph
-  version: 0.5.11
+  version: 0.5.14
   origversion: null
-  status: outdated
+  status: newest
   summary: SPARQL graph database
   maintainers:
     - astro@spaceboyz.net
@@ -217,7 +196,7 @@
     - Apache-2.0
     - MIT
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: oxigraph
   binnames:
     - oxigraph
@@ -236,7 +215,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: oxigraph
   binnames:
     - oxigraph
