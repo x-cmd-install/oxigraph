@@ -47,22 +47,22 @@ x install oxigraph
 
 ## 流行度
 
-- **Star**: 2,136 · **Fork**: 224 · **开放 issue**: 439 · **贡献者**: 54
+- **Star**: 2,137 · **Fork**: 226 · **开放 issue**: 441 · **贡献者**: 54
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 1272 · **开放 PR**: 35 · **已关闭 issue**: 292 · **开放 issue**: 147 · **提交数**: 2534
+- **发布数**: 80 · **已合并 PR**: 1272 · **开放 PR**: 40 · **已关闭 issue**: 292 · **开放 issue**: 149 · **提交数**: 2534
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 67 | 11 | 11 | 10 | 82 |
-| last60d | 2026-10-25 | 1 | 85 | 16 | 15 | 17 | 102 |
-| 90d | 2026-09-25 | 3 | 108 | 20 | 20 | 23 | 124 |
-| last180d | 2026-06-27 | 5 | 215 | 23 | 50 | 38 | 234 |
-| 360d | 2025-12-29 | 11 | 350 | 28 | 64 | 51 | 375 |
-| last720d | 2025-01-03 | 27 | 579 | 33 | 102 | 79 | 655 |
+| 30d | 2026-11-25 | 1 | 62 | 16 | 11 | 11 | 82 |
+| last60d | 2026-10-26 | 1 | 85 | 21 | 14 | 19 | 102 |
+| 90d | 2026-09-26 | 3 | 108 | 25 | 19 | 25 | 124 |
+| last180d | 2026-06-28 | 5 | 215 | 28 | 50 | 40 | 234 |
+| 360d | 2025-12-30 | 11 | 348 | 33 | 64 | 53 | 375 |
+| last720d | 2025-01-04 | 27 | 579 | 38 | 102 | 81 | 655 |
 
 ## Release 资产
 
@@ -77,6 +77,18 @@ x install oxigraph
 | [oxigraph_v0.5.14_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu) | 21.3 MiB | `native/linux/x64/glibc` |
 | [oxigraph_v0.5.14_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe) | 13.3 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/oxigraph) 上共有 **27** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**22** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.5.12` | 🪦 legacy |
+| Debian 13 | `0.4.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.5.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.3.22` | ⚠️ outdated |
+| Nix unstable | `0.5.14` | ✅ latest |
+
 ## 改进这些数据
 
 oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `oxigraph` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +98,4 @@ oxigraph 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:11:52Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T05:56:36Z._
