@@ -14,15 +14,15 @@ x install oxigraph
 
 ## Code insight
 
-Total: **88,173** lines of code across **209** files in the top 5 languages.
+Total: **88,260** lines of code across **209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,609 | 1,366 | 5,706 | 162 |
-| Json | 2,303 | 0 | 0 | 4 |
-| Python | 1,979 | 25 | 256 | 11 |
+| Rust | 81,646 | 1,362 | 5,707 | 162 |
+| Json | 2,304 | 0 | 0 | 4 |
+| Python | 2,015 | 25 | 254 | 11 |
 | Toml | 1,144 | 4 | 126 | 27 |
-| TypeScript | 479 | 3 | 62 | 5 |
+| TypeScript | 492 | 3 | 64 | 5 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.14` (2026-12-09)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,137 · **Forks**: 226 · **Open issues**: 441 · **Contributors**: 54
+- **Stars**: 2,137 · **Forks**: 227 · **Open issues**: 441 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1272 · **Open PRs**: 40 · **Closed issues**: 292 · **Open issues**: 149 · **Commits**: 2534
+- **Releases**: 80 · **Merged PRs**: 1281 · **Open PRs**: 34 · **Closed issues**: 293 · **Open issues**: 148 · **Commits**: 2543
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 62 | 16 | 11 | 11 | 82 |
-| last60d | 2026-10-26 | 1 | 85 | 21 | 14 | 19 | 102 |
-| 90d | 2026-09-26 | 3 | 108 | 25 | 19 | 25 | 124 |
-| last180d | 2026-06-28 | 5 | 215 | 28 | 50 | 40 | 234 |
-| 360d | 2025-12-30 | 11 | 348 | 33 | 64 | 53 | 375 |
-| last720d | 2025-01-04 | 27 | 579 | 38 | 102 | 81 | 655 |
+| 30d | 2026-11-26 | 1 | 71 | 10 | 11 | 10 | 91 |
+| last60d | 2026-10-27 | 1 | 94 | 15 | 13 | 17 | 111 |
+| 90d | 2026-09-27 | 3 | 117 | 19 | 20 | 24 | 133 |
+| last180d | 2026-06-29 | 5 | 224 | 22 | 51 | 39 | 243 |
+| 360d | 2025-12-31 | 11 | 357 | 27 | 65 | 52 | 384 |
+| last720d | 2025-01-05 | 27 | 588 | 32 | 103 | 80 | 662 |
 
 ## Release assets
 
@@ -77,18 +77,6 @@ Lowest-scoring checks:
 | [oxigraph_v0.5.14_x86_64_linux_gnu](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_linux_gnu) | 21.3 MiB | `native/linux/x64/glibc` |
 | [oxigraph_v0.5.14_x86_64_windows_msvc.exe](https://github.com/oxigraph/oxigraph/releases/download/v0.5.14/oxigraph_v0.5.14_x86_64_windows_msvc.exe) | 13.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/oxigraph). **4** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.5.12` | 🪦 legacy |
-| Debian 13 | `0.4.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.5.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.3.22` | ⚠️ outdated |
-| Nix unstable | `0.5.14` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oxigraph` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:35Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:32Z._
