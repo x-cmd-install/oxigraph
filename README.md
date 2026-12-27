@@ -14,11 +14,11 @@ x install oxigraph
 
 ## Code insight
 
-Total: **88,260** lines of code across **209** files in the top 5 languages.
+Total: **88,247** lines of code across **209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,646 | 1,362 | 5,707 | 162 |
+| Rust | 81,633 | 1,361 | 5,709 | 162 |
 | Json | 2,304 | 0 | 0 | 4 |
 | Python | 2,015 | 25 | 254 | 11 |
 | Toml | 1,144 | 4 | 126 | 27 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.14` (2026-12-09)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,137 · **Forks**: 227 · **Open issues**: 441 · **Contributors**: 56
+- **Stars**: 2,139 · **Forks**: 228 · **Open issues**: 442 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1281 · **Open PRs**: 34 · **Closed issues**: 293 · **Open issues**: 148 · **Commits**: 2543
+- **Releases**: 80 · **Merged PRs**: 1283 · **Open PRs**: 37 · **Closed issues**: 293 · **Open issues**: 149 · **Commits**: 2545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 71 | 10 | 11 | 10 | 91 |
-| last60d | 2026-10-27 | 1 | 94 | 15 | 13 | 17 | 111 |
-| 90d | 2026-09-27 | 3 | 117 | 19 | 20 | 24 | 133 |
-| last180d | 2026-06-29 | 5 | 224 | 22 | 51 | 39 | 243 |
-| 360d | 2025-12-31 | 11 | 357 | 27 | 65 | 52 | 384 |
-| last720d | 2025-01-05 | 27 | 588 | 32 | 103 | 80 | 662 |
+| 30d | 2026-11-27 | 1 | 70 | 13 | 9 | 11 | 93 |
+| last60d | 2026-10-28 | 1 | 96 | 17 | 13 | 18 | 113 |
+| 90d | 2026-09-28 | 3 | 119 | 22 | 20 | 25 | 135 |
+| last180d | 2026-06-30 | 5 | 226 | 25 | 51 | 40 | 245 |
+| 360d | 2026-01-01 | 11 | 359 | 30 | 65 | 53 | 386 |
+| last720d | 2025-01-06 | 27 | 590 | 35 | 103 | 81 | 664 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:32Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:41:42Z._
