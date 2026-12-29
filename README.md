@@ -14,11 +14,11 @@ x install oxigraph
 
 ## Code insight
 
-Total: **87,631** lines of code across **209** files in the top 5 languages.
+Total: **89,127** lines of code across **211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,017 | 1,337 | 5,712 | 162 |
+| Rust | 82,419 | 1,380 | 5,784 | 164 |
 | Json | 2,304 | 0 | 0 | 4 |
 | Python | 2,015 | 25 | 254 | 11 |
 | Toml | 1,144 | 4 | 126 | 27 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.14` (2026-12-09)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,139 · **Forks**: 230 · **Open issues**: 443 · **Contributors**: 57
+- **Stars**: 2,141 · **Forks**: 231 · **Open issues**: 443 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1288 · **Open PRs**: 39 · **Closed issues**: 295 · **Open issues**: 148 · **Commits**: 2549
+- **Releases**: 80 · **Merged PRs**: 1297 · **Open PRs**: 38 · **Closed issues**: 296 · **Open issues**: 147 · **Commits**: 2559
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 73 | 15 | 11 | 10 | 78 |
-| last60d | 2026-10-29 | 1 | 101 | 19 | 15 | 16 | 113 |
-| 90d | 2026-09-29 | 3 | 124 | 24 | 22 | 24 | 137 |
-| last180d | 2026-07-01 | 5 | 231 | 27 | 53 | 38 | 248 |
-| 360d | 2026-01-02 | 11 | 363 | 32 | 67 | 52 | 384 |
-| last720d | 2025-01-07 | 27 | 595 | 37 | 105 | 80 | 668 |
+| 30d | 2026-11-29 | 1 | 80 | 14 | 12 | 9 | 88 |
+| last60d | 2026-10-30 | 1 | 110 | 19 | 16 | 15 | 123 |
+| 90d | 2026-09-30 | 3 | 133 | 22 | 23 | 23 | 147 |
+| last180d | 2026-07-02 | 5 | 239 | 26 | 49 | 37 | 258 |
+| 360d | 2026-01-03 | 11 | 371 | 31 | 68 | 51 | 394 |
+| last720d | 2025-01-08 | 27 | 604 | 36 | 105 | 78 | 678 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:13:21Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:59:33Z._
