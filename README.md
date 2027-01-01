@@ -14,11 +14,11 @@ x install oxigraph
 
 ## Code insight
 
-Total: **88,381** lines of code across **211** files in the top 5 languages.
+Total: **88,440** lines of code across **211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,670 | 1,382 | 5,764 | 164 |
+| Rust | 81,729 | 1,390 | 5,760 | 164 |
 | Json | 2,304 | 0 | 0 | 4 |
 | Python | 2,015 | 25 | 254 | 11 |
 | Toml | 1,147 | 4 | 126 | 27 |
@@ -26,13 +26,13 @@ Total: **88,381** lines of code across **211** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.6 / 10**
+Overall score: **6.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 10/24 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.14` (2026-12-09)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,146 · **Forks**: 232 · **Open issues**: 445 · **Contributors**: 59
+- **Stars**: 2,147 · **Forks**: 232 · **Open issues**: 445 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1303 · **Open PRs**: 41 · **Closed issues**: 297 · **Open issues**: 148 · **Commits**: 2565
+- **Releases**: 80 · **Merged PRs**: 1306 · **Open PRs**: 42 · **Closed issues**: 297 · **Open issues**: 148 · **Commits**: 2568
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 81 | 17 | 13 | 10 | 0 |
-| last60d | 2026-11-01 | 1 | 112 | 22 | 17 | 16 | 0 |
-| 90d | 2026-10-02 | 3 | 137 | 25 | 24 | 24 | 0 |
-| last180d | 2026-07-04 | 5 | 245 | 29 | 50 | 38 | 0 |
-| 360d | 2026-01-05 | 11 | 376 | 34 | 69 | 51 | 0 |
-| last720d | 2025-01-10 | 27 | 606 | 39 | 106 | 79 | 684 |
+| 30d | 2026-12-02 | 1 | 82 | 18 | 13 | 10 | 97 |
+| last60d | 2026-11-02 | 1 | 115 | 23 | 17 | 16 | 132 |
+| 90d | 2026-10-03 | 3 | 140 | 26 | 24 | 24 | 156 |
+| last180d | 2026-07-05 | 5 | 248 | 30 | 50 | 38 | 267 |
+| 360d | 2026-01-06 | 11 | 379 | 35 | 69 | 51 | 403 |
+| last720d | 2025-01-11 | 27 | 606 | 40 | 106 | 79 | 687 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:16Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:44:23Z._
