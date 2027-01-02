@@ -1,0 +1,367 @@
+about:
+  description: "SPARQL graph database"
+  license: Apache-2.0
+  homepage: 
+  head: caf7558
+  archived: false
+  latestVersion: "v0.5.14"
+  latestRelease: "v0.5.14"
+  latestPrerelease: "v0.5.3-post.1"
+  collectedAt: 2027-01-02T05:58:25Z
+timeline:
+  created: 2018-05-16
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-09
+  lastRelease: 2026-12-09
+  lastPrerelease: 2025-12-19
+popularity:
+  star: 2149
+  watcher: 31
+  fork: 234
+  release: 80
+  contributor: 59
+  pullRequest: 1661
+  issue: 447
+language:
+  Rust: 3715541
+  Python: 85093
+  TypeScript: 21201
+  C++: 10183
+  C: 3762
+  Ruby: 1710
+  Dockerfile: 1231
+  HTML: 881
+  Shell: 168
+  JavaScript: 62
+totalBytes: 3839832
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 85
+    openPR: 20
+    closedIssue: 13
+    openIssue: 12
+    commit: 101
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 117
+    openPR: 25
+    closedIssue: 16
+    openIssue: 18
+    commit: 136
+  last90d:
+    since: 2026-10-04
+    release: 3
+    mergedPR: 144
+    openPR: 28
+    closedIssue: 24
+    openIssue: 26
+    commit: 160
+  last180d:
+    since: 2026-07-06
+    release: 5
+    mergedPR: 252
+    openPR: 32
+    closedIssue: 50
+    openIssue: 40
+    commit: 271
+  last360d:
+    since: 2026-01-07
+    release: 11
+    mergedPR: 382
+    openPR: 37
+    closedIssue: 68
+    openIssue: 53
+    commit: 407
+  last720d:
+    since: 2025-01-12
+    release: 26
+    mergedPR: 610
+    openPR: 42
+    closedIssue: 106
+    openIssue: 81
+    commit: 682
+total:
+  release: 80
+  mergedPR: 1310
+  openPR: 44
+  closedIssue: 297
+  openIssue: 150
+  commit: 2572
+---
+path: /home/runner/.x-repo/github.com/oxigraph/oxigraph
+collectedAt: 2027-01-02T05:58:28Z
+loc:
+  Rust:
+    code: 81744
+    comments: 1390
+    blanks: 5762
+    files: 164
+  Json:
+    code: 2322
+    comments: 0
+    blanks: 0
+    files: 4
+  Python:
+    code: 2015
+    comments: 25
+    blanks: 254
+    files: 11
+  Toml:
+    code: 1147
+    comments: 4
+    blanks: 126
+    files: 27
+  TypeScript:
+    code: 492
+    comments: 3
+    blanks: 64
+    files: 5
+  Cpp:
+    code: 291
+    comments: 3
+    blanks: 38
+    files: 2
+  Svg:
+    code: 178
+    comments: 0
+    blanks: 0
+    files: 3
+  ReStructuredText:
+    code: 171
+    comments: 0
+    blanks: 70
+    files: 6
+  CHeader:
+    code: 71
+    comments: 4
+    blanks: 19
+    files: 1
+  Dockerfile:
+    code: 24
+    comments: 0
+    blanks: 1
+    files: 1
+  Html:
+    code: 14
+    comments: 0
+    blanks: 0
+    files: 1
+  JavaScript:
+    code: 2
+    comments: 0
+    blanks: 1
+    files: 1
+  Sh:
+    code: 2
+    comments: 1
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1895
+    blanks: 733
+    files: 24
+  Text:
+    code: 0
+    comments: 57
+    blanks: 8
+    files: 9
+total:
+  code: 88703
+  comments: 13105
+  blanks: 8833
+  files: 260
+---
+date: "2026-12-28"
+repo:
+  name: github.com/oxigraph/oxigraph
+  commit: 04b2d976ddf5aae85d5c0f5e80c9c0c0a6ef45bb
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 6.7
+checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 5
+    reason: Found 17/29 approved changesets -- score normalized to 5
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Token-Permissions
+    score: 10
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/artifacts.yml:133'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/artifacts.yml:191'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/artifacts.yml:472'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/artifacts.yml:58'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yml:499'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yml:528'
+      - 'Info: found token with ''none'' permissions: .github/workflows/artifacts.yml:1'
+      - 'Info: found token with ''none'' permissions: .github/workflows/nightly.yml:1'
+      - 'Info: found token with ''none'' permissions: .github/workflows/tests.yml:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE-APACHE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE-APACHE:0'
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/jsonld.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/n3.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/nquads.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/rdf_xml.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_query.rs:2'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_query_eval.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_results_json.rs:2'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_results_tsv.rs:2'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_results_xml.rs:2'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_update.rs:2'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/sparql_update_eval.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/trig.rs:3'
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v0.5.14 not signed: https://api.github.com/repos/oxigraph/oxigraph/releases/475759715'
+      - 'Warn: release artifact v0.5.13 not signed: https://api.github.com/repos/oxigraph/oxigraph/releases/421065263'
+      - 'Warn: release artifact v0.5.12 not signed: https://api.github.com/repos/oxigraph/oxigraph/releases/416647130'
+      - 'Warn: release artifact v0.5.11 not signed: https://api.github.com/repos/oxigraph/oxigraph/releases/381514173'
+      - 'Warn: release artifact v0.5.10 not signed: https://api.github.com/repos/oxigraph/oxigraph/releases/379377032'
+      - 'Warn: release artifact v0.5.14 is not immutable: https://api.github.com/repos/oxigraph/oxigraph/releases/475759715'
+      - 'Warn: release artifact v0.5.13 is not immutable: https://api.github.com/repos/oxigraph/oxigraph/releases/421065263'
+      - 'Warn: release artifact v0.5.12 is not immutable: https://api.github.com/repos/oxigraph/oxigraph/releases/416647130'
+      - 'Warn: release artifact v0.5.11 is not immutable: https://api.github.com/repos/oxigraph/oxigraph/releases/381514173'
+      - 'Warn: release artifact v0.5.10 is not immutable: https://api.github.com/repos/oxigraph/oxigraph/releases/379377032'
+      - 'Warn: release artifact v0.5.14 does not have provenance: https://api.github.com/repos/oxigraph/oxigraph/releases/475759715'
+      - 'Warn: release artifact v0.5.13 does not have provenance: https://api.github.com/repos/oxigraph/oxigraph/releases/421065263'
+      - 'Warn: release artifact v0.5.12 does not have provenance: https://api.github.com/repos/oxigraph/oxigraph/releases/416647130'
+      - 'Warn: release artifact v0.5.11 does not have provenance: https://api.github.com/repos/oxigraph/oxigraph/releases/381514173'
+      - 'Warn: release artifact v0.5.10 does not have provenance: https://api.github.com/repos/oxigraph/oxigraph/releases/379377032'
+  - name: Branch-Protection
+    score: 1
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''0.5'''
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: branch ''main'' does not require approvers'
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Warn: no status checks found to merge onto branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/artifacts.yml:235'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Pinned-Dependencies
+    score: 5
+    reason: dependency not pinned by hash detected -- score normalized to 5
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:275: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:380: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/artifacts.yml:386: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:103: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:114: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:474: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:137: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:159: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:163: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:168: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:291: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:307: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:324: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:71: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:75: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:80: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:193: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:212: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:216: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:222: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/artifacts.yml:250: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/artifacts.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/nightly.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/nightly.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:417: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:223: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:203: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:261: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:555: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:490: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:176: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:502: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:507: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/tests.yml:516: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:520: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:159: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:359: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:324: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:108: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:444: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:448: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:464: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:307: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:44: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:213: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:125: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:407: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:292: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:297: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:277: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:186: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:193: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:142: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:338: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:531: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:482: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:473: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:387: update your workflow using https://app.stepsecurity.io/secureworkflow/oxigraph/oxigraph/tests.yml/main?enable=pin'
+      - 'Warn: containerImage not pinned by hash: cli/Dockerfile:1: pin your Docker image by updating rust:1-bookworm to rust:1-bookworm@sha256:2c873f08f668851095c2df73442a1a3097ba696d5a3ad46b05b52b69cf6b2e19'
+      - 'Warn: containerImage not pinned by hash: cli/Dockerfile:22: pin your Docker image by updating gcr.io/distroless/cc-debian12 to gcr.io/distroless/cc-debian12@sha256:e5d81ddde149641e2a9ba55be4545bc125c67de07508b03ba4c22e6eb0ded5aa'
+      - 'Warn: npmCommand not pinned by hash: .github/workflows/artifacts.yml:304'
+      - 'Warn: npmCommand not pinned by hash: .github/workflows/tests.yml:350'
+      - 'Info:   4 out of  64 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:  24 out of  26 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   2 containerImage dependencies pinned'
+      - 'Info:   0 out of   2 npmCommand dependencies pinned'
+---
