@@ -14,12 +14,12 @@ x install oxigraph
 
 ## Code insight
 
-Total: **88,440** lines of code across **211** files in the top 5 languages.
+Total: **88,473** lines of code across **211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,729 | 1,390 | 5,760 | 164 |
-| Json | 2,304 | 0 | 0 | 4 |
+| Rust | 81,744 | 1,390 | 5,762 | 164 |
+| Json | 2,322 | 0 | 0 | 4 |
 | Python | 2,015 | 25 | 254 | 11 |
 | Toml | 1,147 | 4 | 126 | 27 |
 | TypeScript | 492 | 3 | 64 | 5 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.14` (2026-12-09)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,147 · **Forks**: 232 · **Open issues**: 445 · **Contributors**: 59
+- **Stars**: 2,149 · **Forks**: 234 · **Open issues**: 447 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1306 · **Open PRs**: 42 · **Closed issues**: 297 · **Open issues**: 148 · **Commits**: 2568
+- **Releases**: 80 · **Merged PRs**: 1310 · **Open PRs**: 44 · **Closed issues**: 297 · **Open issues**: 150 · **Commits**: 2572
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 82 | 18 | 13 | 10 | 97 |
-| last60d | 2026-11-02 | 1 | 115 | 23 | 17 | 16 | 132 |
-| 90d | 2026-10-03 | 3 | 140 | 26 | 24 | 24 | 156 |
-| last180d | 2026-07-05 | 5 | 248 | 30 | 50 | 38 | 267 |
-| 360d | 2026-01-06 | 11 | 379 | 35 | 69 | 51 | 403 |
-| last720d | 2025-01-11 | 27 | 606 | 40 | 106 | 79 | 687 |
+| 30d | 2026-12-03 | 1 | 85 | 20 | 13 | 12 | 101 |
+| last60d | 2026-11-03 | 1 | 117 | 25 | 16 | 18 | 136 |
+| 90d | 2026-10-04 | 3 | 144 | 28 | 24 | 26 | 160 |
+| last180d | 2026-07-06 | 5 | 252 | 32 | 50 | 40 | 271 |
+| 360d | 2026-01-07 | 11 | 382 | 37 | 68 | 53 | 407 |
+| last720d | 2025-01-12 | 26 | 610 | 42 | 106 | 81 | 682 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for oxigraph lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:44:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:58:51Z._
